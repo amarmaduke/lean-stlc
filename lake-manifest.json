@@ -8,7 +8,7 @@
    "rev": "1001e7d141a1bf904b4028a889666c752953bf25",
    "name": "«lean-subst»",
    "manifestFile": "lake-manifest.json",
-   "inputRev": "main",
+   "inputRev": "1001e7d141a1bf904b4028a889666c752953bf25",
    "inherited": false,
    "configFile": "lakefile.toml"},
   {"url": "https://github.com/amarmaduke/lilac",
